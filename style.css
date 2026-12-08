@@ -250,3 +250,20 @@ td.tenue { color: var(--tenue); }
   box-shadow: 0 1px 2px rgb(0 0 0 / .25);
 }
 .vuoto .numero { display: none; }
+
+/* Misura del quadro (larghezza × altezza in cm) */
+.misura {
+  position: absolute;
+  right: 3px;
+  bottom: 3px;
+  padding: 0 4px;
+  border-radius: 9px;
+  background: rgb(255 255 255 / .9);
+  color: var(--testo);
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 15px;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 1px 2px rgb(0 0 0 / .25);
+}

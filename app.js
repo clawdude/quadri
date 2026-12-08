@@ -125,6 +125,7 @@
     } else segnaposto();
     div("chiodo", e);
     if (q.foto) div("numero", e).textContent = q.etichetta;
+    div("misura", e).textContent = `${num(q.larghezza)}×${num(q.altezza)}`;
     e.addEventListener("pointerdown", (ev) => inizia(ev, q));
     e.addEventListener("pointermove", muovi);
     e.addEventListener("pointerup", fine);
