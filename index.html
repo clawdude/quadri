@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Quadri sul muro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="titolo">
+      <h1>Quadri sul muro</h1>
+      <span id="dimensioni"></span>
+    </div>
+    <div class="azioni">
+      <select id="versioni" aria-label="Versioni salvate"></select>
+      <button id="salva">Salva versione</button>
+      <button id="svuota">Svuota muro</button>
+      <button id="misure-btn" class="primario">Misure chiodi</button>
+    </div>
+  </header>
+
+  <main id="area"><div id="stage"></div></main>
+
+  <footer id="stato"></footer>
+
+  <dialog id="misure">
+    <div class="dialogo-testa">
+      <h2>Dove mettere i chiodi</h2>
+      <div class="no-print">
+        <button id="stampa">Stampa</button>
+        <button id="chiudi" class="primario" autofocus>Chiudi</button>
+      </div>
+    </div>
+    <div id="misure-contenuto"></div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
